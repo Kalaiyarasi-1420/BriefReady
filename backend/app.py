@@ -4,7 +4,7 @@ from flask_cors import CORS
 from analyzer import TOPICS, analyze
 
 app = Flask(__name__)
-CORS(app)
+CORS(app, origins=["https://kalaiyarasi-1420.github.io"])
 
 
 @app.get("/")
