@@ -57,5 +57,17 @@ button:focus-visible, textarea:focus { outline: 3px solid #7C3AED; }
   text-align: left;
   margin: 16px 0;
   padding: 20px;
-  border-radius:
-  
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(91, 33, 182, 0.10);
+}
+
+#warnings { background: #fff7ed; border: 1px solid #fdba74; }
+
+#status:empty, #results:empty, #questions:empty, #warnings:empty { display: none; }
+#results:empty ~ #copy-btn { display: none; }
+
+.item { margin: 10px 0; padding: 12px 16px; border-left: 6px solid; border-radius: 8px; }
+.confirmed { background: #f0fdf4; border-color: #16a34a; }
+.unclear { background: #fffbeb; border-color: #d97706; }
+.missing { background: #fef2f2; border-color: #dc2626; }
+.excluded { background: #f1f5f9; border-color: #64748b; }
