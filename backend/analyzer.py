@@ -42,8 +42,12 @@ def find_items(text):
         for topic, words in TOPICS.items():
             for word in words:
                 if re.search(rf"\b{word}\b", low):
+                    value = word
+                    count = re.search(rf"(\d+)\s*{word}\b", low)
+                    if topic == "pages" and count:
+                        value = f"{count.group(1)} {word}"
                     items.append({"topic": topic, "status": get_status(word, low),
-                                  "value": word, "quote": clause})
+                                  "value": value, "quote": clause})
     return items
 
 
