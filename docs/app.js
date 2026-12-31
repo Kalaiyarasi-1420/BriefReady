@@ -1,4 +1,4 @@
-const API_URL = "";
+const API_URL = "https://briefready-backend-ui36.onrender.com";
 const analyzeBtn = document.getElementById("analyze-btn");
 const statusBox = document.getElementById("status");
 const resultsBox = document.getElementById("results");
