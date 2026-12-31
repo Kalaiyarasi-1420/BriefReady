@@ -71,3 +71,4 @@ button:focus-visible, textarea:focus { outline: 3px solid #7C3AED; }
 .unclear { background: #fffbeb; border-color: #d97706; }
 .missing { background: #fef2f2; border-color: #dc2626; }
 .excluded { background: #f1f5f9; border-color: #64748b; }
+#questions input { width: 100%; padding: 10px; box-sizing: border-box; }
