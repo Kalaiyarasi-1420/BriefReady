@@ -14,7 +14,7 @@ QUESTIONS = {
     "pages": "How many pages do you need?",
     "features": "Which features do you want to add?",
     "content": "Who will provide the text,images,content?",
-    "design": "Can you share example designs or colours?(Yes/No)",
+    "design": "Can you share example designs or colours?",
     "deadline": "What exact date do you need it by?(Date/Month/Year)",
 }
 
