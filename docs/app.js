@@ -27,7 +27,9 @@ async function analyze() {
       return;
     }
     render(data);
-    statusBox.textContent = "";
+    statusBox.textContent = data.items.every(i => i.status === "missing")
+      ? "I couldn't find project details. Try naming a website, app, pages or deadline."
+      : "";
   } catch (error) {
     statusBox.textContent = "Could not reach the server.";
   } finally {
@@ -35,8 +37,17 @@ async function analyze() {
   }
 }
 
-function render(data) {
+function clearResults() {
   resultsBox.textContent = "";
+  questionsBox.textContent = "";
+  warningsBox.textContent = "";
+}
+
+function render(data) {
+  clearResults();
+  if (data.items.every(i => i.status === "missing")) {
+    return;
+  }
   for (const item of data.items) {
     const line = document.createElement("p");
     const key = item.topic + "|" + item.value;
@@ -102,6 +113,7 @@ function render(data) {
 analyzeBtn.addEventListener("click", function () {
   answers = {};
   for (const key in edits) delete edits[key];
+  clearResults();
   analyze();
 });
 
