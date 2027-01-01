@@ -11,11 +11,11 @@ TOPICS = {
 VAGUE = ["modern", "simple", "quickly", "asap", "urgent", "soon"]
 QUESTIONS = {
     "deliverable": "What exactly should we build?",
-    "pages": "Which pages do you need?",
-    "features": "Which features do you need?",
-    "content": "Who will provide the text and images?",
-    "design": "Can you share example designs or colours?",
-    "deadline": "What exact date do you need it by?",
+    "pages": "How many pages do you need?",
+    "features": "Which features do you want to add?",
+    "content": "Who will provide the text,images,content?",
+    "design": "Can you share example designs or colours?(Yes/No)",
+    "deadline": "What exact date do you need it by?(Date/Month/Year)",
 }
 
 
