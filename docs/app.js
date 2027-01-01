@@ -92,6 +92,11 @@ function render(data) {
     p.contentEditable = "true";
     const answer = document.createElement("input");
     answer.placeholder = "Type client's answer and press Enter";
+        answer.placeholder = "Type client's answer and press Enter";   
+    if (q.topic === "deadline") {                                 
+      ...
+    }                                                              
+    answer.value = answers[q.topic] || "";                        
     answer.value = answers[q.topic] || "";
     answer.addEventListener("change", function () {
       const value = answer.value.trim().slice(0, 500);
